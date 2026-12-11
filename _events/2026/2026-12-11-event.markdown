@@ -3,9 +3,10 @@ type: draft
 date: 2026-12-11 19:00:00
 title: "Bärenfinale / Draft / Commander"
 location: Spielweltenfabrik
+winner: Doménique
 players:
-  draft: 0
-  commander: 0
+  draft: 14
+  commander: 4
 last_modified: 20261125T20180700Z
 num_of_changes: 4
 ---
