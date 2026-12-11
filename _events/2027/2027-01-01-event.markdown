@@ -6,7 +6,7 @@ location: Spielweltenfabrik
 players:
   draft: 0
   commander: 0
-last_modified: 20261125T20180700Z
-num_of_changes: 5
+last_modified: 20261212T00201800Z
+num_of_changes: 6
 ---
 Event fällt aus.
