@@ -1,9 +1,10 @@
 ---
 type: draft
 date: 2026-12-11 19:00:00
-title: "Bärenfinale / Draft / Commander"
+title: "Bärenfinale / Commander"
 location: Spielweltenfabrik
 winner: Doménique
+deck: https://moxfield.com/decks/o309dVd8fkmcgU6G0p0Wtw
 players:
   draft: 14
   commander: 4
