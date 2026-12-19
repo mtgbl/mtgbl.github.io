@@ -1,11 +1,12 @@
 ---
 type: draft
 date: 2026-12-18 19:00:00
-title: "Weihnachtsdraft/ Commander"
+title: "Weihnachtsdraft / Commander"
 location: Spielweltenfabrik
+winner: Thomas
 players:
-  draft: 0
-  commander: 0
+  draft: 8
+  commander: 19
 last_modified: 20261120T16445300Z
 num_of_changes: 4
 ---
